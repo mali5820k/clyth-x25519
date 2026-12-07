@@ -1,0 +1,24 @@
+{
+  "compiler": "1.0.0",
+  "credits": [
+    "Muhammad H. Ali (mali5820k)"
+  ],
+  "dependencies": [],
+  "license": "MIT",
+  "name": "x25519",
+  "repository": "https://github.com/mali5820k/clyth-x25519",
+  "resources": [
+    "README.md",
+    "UPSTREAM_AUTHORS.md",
+    "examples/rfc7748.clyth",
+    "tests/check.py",
+    "ExternalLicenses.json",
+    "ExternalLicenses.md",
+    "UPSTREAM_PROVENANCE.md",
+    "scripts/render-licenses.py",
+    "third-party-notices/monocypher-x25519/1-LICENCE.md",
+    "third-party-notices/monocypher-x25519/source-header-1.txt",
+    "third-party-notices/monocypher-x25519/source-header-2.txt"
+  ],
+  "version": "0.1.0"
+}

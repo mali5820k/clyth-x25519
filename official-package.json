@@ -1,0 +1,6 @@
+{
+  "repository": "https://github.com/mali5820k/clyth-x25519",
+  "repositoryName": "clyth-x25519",
+  "scope": "X25519 key agreement.",
+  "status": "experimental"
+}
